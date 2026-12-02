@@ -52,7 +52,7 @@ initial-scale=1.0">
                 <p>Unknown</p>
                 <p>${art.creation_date}</p> 
             </div>` 
-            document.getElementById('image').innerHTML= info  
+            document.getElementById('art-image').innerHTML= info  
                 } else {
             let info = `<div>
                 <img src="${art.images.web.url}" style="max-width:100%">
@@ -60,7 +60,7 @@ initial-scale=1.0">
                 <p>${art.creators[0].description}</p>
                 <p>${art.creation_date}</p>
             </div>`
-            document.getElementById('image').innerHTML= info
+            document.getElementById('art-image').innerHTML= info
         }
             
         }
@@ -90,6 +90,6 @@ initial-scale=1.0">
         </p>
         <a href="#" onclick="OnClickModern()">Art 1800-Today</a>
     </div>
-    <div id='image'></div>
+    <div id='art-image'></div>
 </body>
 </html>
