@@ -129,8 +129,8 @@ body { font-family: sans-serif; }
 
 .buttons div {  
     display: flex;
-    justify-content: center;
     gap: 12px;
+    justify-content: center;
 }
 .buttons button {
     margin: 20px 0;
