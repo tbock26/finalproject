@@ -292,7 +292,7 @@ canvas {
     position:relative;
     z-index: 1}
 /* history page styles */
-."era-subtitle"{font-weight:bold; font-size:120%;}
-#"art-image"{padding:5%;}
+.era-subtitle{font-weight:bold; font-size:120%;}
+#art-image{padding:5%;}
 
 #clearfix {clear:both;}
