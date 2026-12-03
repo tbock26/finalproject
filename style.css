@@ -131,8 +131,7 @@ body { font-family: sans-serif; }
     display: flex;
     justify-content: center;
     gap: 12px;
-    padding: 50%;
-    background-color: #666600;
+    background-color: #E9C46A;
     
 }
 .buttons button {
@@ -305,6 +304,9 @@ canvas {
     background: #E76F51;
     color: #fff;
   }
+.art-info{
+    padding-bottom: 10px;
+}
  /* educators page styles */
     .lesson {
       max-width: 800px;
