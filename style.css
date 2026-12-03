@@ -132,6 +132,7 @@ body { font-family: sans-serif; }
     justify-content: center;
     gap: 12px;
     padding: 50%;
+    background-color: #666600;
     
 }
 .buttons button {
