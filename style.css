@@ -254,9 +254,10 @@ canvas {
 
 /* quiz styles */
 .quizbody 
-{ font-family: sans-serif; max-width: 500px; margin: 50px auto; 
+{ font-family: sans-serif;  
     background: #E9C46A;}
-  
+
+#quiz-container {max-width: 500px; margin: 50px auto;}
 .option-btn { display: block; width: 100%; padding: 10px; margin: 8px 0; text-align: left; cursor: pointer; background: #388388;
     color: #F4A261; border-radius: 6px;
     font-size: 16px;}
@@ -264,7 +265,12 @@ canvas {
 .option-btn:hover { background: #E76F51;
     color: #fff;}
     
-#result { font-weight: bold; font-size: 1.2em; margin-top: 20px; }
+#result {
+  max-width: 500px;
+  margin: 20px auto 0;
+  font-weight: bold;
+  font-size: 1.2em;
+}
 
 /* footer styles */
 
