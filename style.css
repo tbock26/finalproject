@@ -128,7 +128,6 @@ body { font-family: sans-serif; }
 }
 
 .buttons div {  
-     #age-buttons {
     display: flex;
     justify-content: center;
     gap: 12px;
