@@ -37,8 +37,12 @@ body { font-family: sans-serif; }
   text-decoration: none;
 }
 
-.nav-links a:hover { color: #8AB17D; }
+.nav-links .dropdown > span {
+  color: #F4A261;
+}
 
+.nav-links a:hover { color: #8AB17D; }
+.nav-links .dropdown:hover > span { color: #8AB17D; }
 .nav-links .dropdown {
   position: relative;
 }
