@@ -6,7 +6,8 @@
     background: #E9C46A;
     color: #388388;
     position: sticky;
-    padding: 10px;}
+    padding: 10px;
+}
 
 body {
   margin: 20px;
@@ -28,6 +29,7 @@ body { font-family: sans-serif; }
   display: flex;
   align-items: center;
   background: #388388;
+  border-radius: 6px;
 }
 
 .nav-links { display: flex; gap: 24px; list-style: none; }
