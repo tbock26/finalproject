@@ -276,10 +276,29 @@ canvas {
 
 /* history page styles */
 
-.era-subtitle{color:#388388; font-weight:bold; font-size:120%;}
-#art-image{padding:5%;}
-.history-container{padding:16px 20px;}
+.era-subtitle{
+    color:#388388; 
+    font-weight:bold;
+    font-size:120%;}
+#art-image{
+    padding:5%;}
+.history-container{
+    padding:16px 20px;}
+.art-link{
+    margin: 20px 0;
+    padding: 10px 18px;
+    background: #388388;
+    color: #F4A261;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+  }
 
+  .art-link:hover {
+    background: #E76F51;
+    color: #fff;
+      
  /* educators page styles */
     .lesson {
       max-width: 800px;
