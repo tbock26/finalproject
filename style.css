@@ -160,7 +160,12 @@ body { font-family: sans-serif; }
   max-width: 900px;
   margin: 0 auto;
   padding: 10px 20px 30px;
-  background-color: #388388;
+  margin-top: 20px;
+  padding: 16px 20px;
+  background: #F4A261;
+  font-size: 16px;
+  line-height: 1.4;
+  text-align: left;
 
 }
 
@@ -168,7 +173,7 @@ body { font-family: sans-serif; }
   display: grid;
   gap: 0;
 }
-
+/*
 .about-container h2 {
   margin-top: 20px;
   padding: 16px 20px;
@@ -178,6 +183,7 @@ body { font-family: sans-serif; }
   line-height: 1.4;
   text-align: left;
 }
+*/
 
 .about-container p {
   padding: 16px 20px;
