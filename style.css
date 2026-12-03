@@ -291,7 +291,7 @@ canvas {
 .history-container{
     padding:16px 20px;}
 .art-link{
-    padding-top: 20px 0;
+    padding: 20px 0;
     padding: 10px 18px;
     background: #388388;
     color: #F4A261;
@@ -304,7 +304,7 @@ canvas {
   .art-link:hover {
     background: #E76F51;
     color: #fff;
-      
+  }
  /* educators page styles */
     .lesson {
       max-width: 800px;
