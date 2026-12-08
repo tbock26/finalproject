@@ -97,14 +97,12 @@
     const textarea = document.getElementById('feedback');
     const submitBtn = document.getElementById('submit');
     const message = document.getElementById('message');
-
-    // Submit: clear the textarea and show the thank-you message
+	  
     submitBtn.addEventListener('click', () => {
       textarea.value = '';
       message.textContent = 'Thank you for your submission!';
     });
-
-    // Clicking back into the textarea resets the message
+	  
     textarea.addEventListener('click', () => {
       message.textContent = "We'd love to hear from you!";
     });
