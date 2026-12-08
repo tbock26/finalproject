@@ -89,26 +89,31 @@
 		</section>
 
 <h2 class="header2">Don't see your answer here? Submit your question and someone from our team will get back to you!</h2>
-<textarea id="textarea" placeholder="Type your question here"></textarea> <br><br>
-<button class="buttons" id= "submit">Submit</button>
+<p class="p" id="message">We'd love to hear from you!</p>
+  <textarea id="feedback" rows="200" cols="800"></textarea>
+  <br>
+  <button class="buttons" id="submit">Submit</button>
 
-<p class="p" id="thankYouMessage">We'd love to hear from you!</p>
+  <script>
+    const textarea = document.getElementById('feedback');
+    const submitBtn = document.getElementById('submit');
+    const message = document.getElementById('message');
 
-<script>
-const textarea = document.createElement("textarea");
-const button = document.getElementById("submit");
-const message = document.getElementById("thankYouMessage");
+    // Submit: clear the textarea and show the thank-you message
+    submitBtn.addEventListener('click', () => {
+      textarea.value = '';
+      message.textContent = 'Thank you for your submission!';
+    });
 
-  button.addEventListener('click', () => {
-    textarea.value = '';
-    message.textContent = "Thank you for your submission!"});
-
-
-textarea.addEventListener('click', () => {
-    message.textContent = 'We'd love to hear from you!';
-});
-  
-    </script>
+    // Clicking back into the textarea resets the message
+    textarea.addEventListener('focus', () => {
+      message.textContent = "We'd love to hear from you!";
+    });
+  </script>
+	
+	
+	
+	
 	</main>
     <div id="clearfix"></div>
     <div id="footer">
